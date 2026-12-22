@@ -1,0 +1,38 @@
+# Maison Auto
+
+> Comparatifs d’appareils de nettoyage pour la maison, etablis a partir des fiches des fabricants. Aucun essai en laboratoire, aucun prix sans releve verifie.
+
+## Pages principales
+- [Accueil](https://maison-auto.com/): les familles d’appareils et le simulateur
+- [Simulateur](https://maison-auto.com/simulateur/): deux questions (tache a deleguer, priorite) pour orienter vers un modele
+- [Methode et sources](https://maison-auto.com/methode/): sources datees et credits photos
+- [Affiliation](https://maison-auto.com/affiliation/): transparence sur la remuneration
+
+## Familles
+- [Robots aspirateurs](https://maison-auto.com/categories/robots-aspirateurs/): Quel robot passe sous mes meubles ?
+- [Aspirateurs laveurs](https://maison-auto.com/categories/aspirateurs-laveurs/): Quel laveur pour quel sol ?
+- [Aspirateurs balais](https://maison-auto.com/categories/aspirateurs-balais/): Quel balai pour les poils et les tapis ?
+- [Shampouineuses](https://maison-auto.com/categories/shampouineuses/): Quelle machine pour un canapé ou une moquette ?
+- [Nettoyeurs vapeur](https://maison-auto.com/categories/nettoyeurs-vapeur/): Quel nettoyeur pour sols durs et joints ?
+
+## Modeles
+- [Roborock Saros 10](https://maison-auto.com/produits/roborock-saros-10/): Meubles très bas ; source https://fr.roborock.com/pages/roborock-saros-10 (consultee le 2026-12-22)
+- [Dreame X50 Ultra Complete](https://maison-auto.com/produits/dreame-x50-ultra-complete/): Seuils hauts ; source https://fr.dreametech.com/products/dreame-x50-ultra-complete-robot-aspirateur-laveur-landing (consultee le 2026-12-22)
+- [Ecovacs Deebot T50 Pro Omni](https://maison-auto.com/produits/ecovacs-deebot-t50-pro-omni/): Corps fin sans tourelle ; source https://www.ecovacs.com/fr/campaign/deebot-t50-pro (consultee le 2026-12-22)
+- [Dreame L40 Ultra](https://maison-auto.com/produits/dreame-l40-ultra/): Long cycle mixte ; source https://fr.dreametech.com/products/l40-ultra-robot-aspirateur-laveur-landing (consultee le 2026-12-22)
+- [Kärcher FCV 4](https://maison-auto.com/produits/karcher-fcv-4/): Tapis en mode sec ; source https://www.kaercher.com/fr/home-garden/aspirateurs-laveurs/fcv-4-10561310.html (consultee le 2026-12-22)
+- [Rowenta X-Clean 10](https://maison-auto.com/produits/rowenta-x-clean-10/): Sols durs et meubles ; source https://www.rowenta.fr/p/x-clean-10-aspirateur-laveur-sans-fil-longue-autonomie-nettoyage-et-sechage-automatique/2211401362 (consultee le 2026-12-22)
+- [Dreame H13 Pro](https://maison-auto.com/produits/dreame-h13-pro/): Moins de remplissages ; source https://fr.dreametech.com/products/dreame-h13-pro (consultee le 2026-12-22)
+- [Dreame H15 Pro](https://maison-auto.com/produits/dreame-h15-pro/): Passage à plat ; source https://fr.dreametech.com/products/dreame-h15-pro (consultee le 2026-12-22)
+- [Rowenta X-Force Flex 14.80 Animal](https://maison-auto.com/produits/rowenta-x-force-flex-14-80-animal/): Poils sur canapé ; source https://www.rowenta.fr/p/x-force-flex-1480-aspirateur-balai-sans-fil-240-aw-90-min-animal/2211401333 (consultee le 2026-12-22)
+- [Dyson V15 Detect Absolute](https://maison-auto.com/produits/dyson-v15-detect-absolute/): Poussière sur parquet ; source https://www.dyson.fr/aspirateurs/sans-fil/v15/detect-absolute-jaune-nickel (consultee le 2026-12-22)
+- [Rowenta X-Force Flex 9.60 Allergie](https://maison-auto.com/produits/rowenta-x-force-flex-9-60-allergie/): Poids réduit ; source https://www.rowenta.fr/p/x-force-flex-960-aspirateur-balai-sans-fil-100aw-45min-allergie/7211005323 (consultee le 2026-12-22)
+- [Rowenta X-Force Flex 13.60 Allergie](https://maison-auto.com/produits/rowenta-x-force-flex-13-60-allergie/): Tapis et sols mixtes ; source https://www.rowenta.fr/p/x-force-flex-1360-aspirateur-balai-sans-fil-150-aw-60-min-modele-allergie/2211401276 (consultee le 2026-12-22)
+- [Kärcher SE 3 Compact filaire](https://maison-auto.com/produits/karcher-se-3-compact/): Sièges et recoins ; source https://www.kaercher.com/fr/home-garden/detacheurs-shampouineuses/se-3-compact-version-filaire-10815300.html (consultee le 2026-12-22)
+- [Rowenta Clean It 400 W](https://maison-auto.com/produits/rowenta-clean-it-400/): Petites taches ; source https://www.rowenta.fr/p/clean-it-shampouineuse-detacheur-400w-polyvalent-tous-textiles/1830009160 (consultee le 2026-12-22)
+- [Kärcher SE 4](https://maison-auto.com/produits/karcher-se-4/): Grandes moquettes ; source https://www.kaercher.com/fr/home-garden/detacheurs-shampouineuses/se-4-10811500.html (consultee le 2026-12-22)
+- [Rowenta Clean It 750 W](https://maison-auto.com/produits/rowenta-clean-it-750/): Large choix de brosses ; source https://www.rowenta.fr/p/clean-it-shampouineuse-detacheur-750w-polyvalent-tous-textiles/1830009228 (consultee le 2026-12-22)
+- [Kärcher SC 3 EasyFix](https://maison-auto.com/produits/karcher-sc-3-easyfix/): Démarrage rapide ; source https://www.kaercher.com/fr/home-garden/nettoyeurs-vapeur/sc-3-easyfix-15136500.html (consultee le 2026-12-22)
+- [Polti Vaporetto Smart 100_T](https://maison-auto.com/produits/polti-vaporetto-smart-100-t/): Réservoir amovible ; source https://www.polti.fr/polti-vaporetto-smart-100-t (consultee le 2026-12-22)
+- [Kärcher SC 2 EasyFix](https://maison-auto.com/produits/karcher-sc-2-easyfix/): Joints et carrelage ; source https://www.kaercher.com/fr/home-garden/nettoyeurs-vapeur/sc-2-easyfix-15126000.html (consultee le 2026-12-22)
+- [Polti Vaporetto Pro 95 Turbo Flexi](https://maison-auto.com/produits/polti-vaporetto-pro-95-turbo-flexi/): Vapeur réglable intense ; source https://www.polti.fr/polti-vaporetto-pro-95-turbo-flexi (consultee le 2026-12-22)
