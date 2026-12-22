@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /
+
+Sitemap: https://maison-auto.com/sitemap.xml
