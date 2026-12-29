@@ -99,7 +99,7 @@
         var p2 = find(sim.produits, state.produit);
         html = '<div class="row"><button class="ghost" data-sim-back>← Changer de priorité</button><button class="ghost" data-sim-restart>Recommencer</button></div>' +
           '<div class="eyebrow">Votre priorité · ' + esc(p2.priorite) + "</div><h1>" + esc(p2.marque + " " + p2.modele) + '</h1><p class="lead">' + esc(p2.usage) + "</p>" +
-          '<div class="inline"><a class="cta" href="/produits/' + esc(p2.slug) + '/">Voir la fiche</a><a class="ghost" href="/categories/' + esc(fam.slug) + '/">Comparer les 4 modèles</a></div>' +
+          '<div class="inline"><a class="cta" href="/produits/' + esc(p2.slug) + '/">Voir la fiche</a><a class="ghost" href="/' + esc(fam.slug) + '/">Comparer les 4 modèles</a></div>' +
           '<div class="cols" style="margin-top:18px"><article class="box"><h2>Les chiffres</h2>' + measures(p2, fam) +
           '<small>Fiche du fabricant consultée le ' + esc(dateFr(p2.verifie_le)) + "</small> " +
           '<a href="' + esc(p2.source_url) + '" target="_blank" rel="noopener noreferrer">Vérifier sur le site de ' + esc(p2.marque) + " ↗</a></article>" +

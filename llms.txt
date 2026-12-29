@@ -9,11 +9,11 @@
 - [Affiliation](https://maison-auto.com/affiliation/): transparence sur la remuneration
 
 ## Familles
-- [Robots aspirateurs](https://maison-auto.com/categories/robots-aspirateurs/): Quel robot passe sous mes meubles ?
-- [Aspirateurs laveurs](https://maison-auto.com/categories/aspirateurs-laveurs/): Quel laveur pour quel sol ?
-- [Aspirateurs balais](https://maison-auto.com/categories/aspirateurs-balais/): Quel balai pour les poils et les tapis ?
-- [Shampouineuses](https://maison-auto.com/categories/shampouineuses/): Quelle machine pour un canapé ou une moquette ?
-- [Nettoyeurs vapeur](https://maison-auto.com/categories/nettoyeurs-vapeur/): Quel nettoyeur pour sols durs et joints ?
+- [Robots aspirateurs](https://maison-auto.com/robots-aspirateurs/): Quel robot passe sous mes meubles ?
+- [Aspirateurs laveurs](https://maison-auto.com/aspirateurs-laveurs/): Quel laveur pour quel sol ?
+- [Aspirateurs balais](https://maison-auto.com/aspirateurs-balais/): Quel balai pour les poils et les tapis ?
+- [Shampouineuses](https://maison-auto.com/shampouineuses/): Quelle machine pour un canapé ou une moquette ?
+- [Nettoyeurs vapeur](https://maison-auto.com/nettoyeurs-vapeur/): Quel nettoyeur pour sols durs et joints ?
 
 ## Modeles
 - [Roborock Saros 10](https://maison-auto.com/produits/roborock-saros-10/): Meubles très bas ; source https://fr.roborock.com/pages/roborock-saros-10 (consultee le 2026-12-22)
